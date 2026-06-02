@@ -1,0 +1,15 @@
+{
+  "name": "juncta-price-cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "juncta-prices": "./prices.ts"
+  },
+  "scripts": {
+    "prices": "bun prices.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.1"
+  }
+}
